@@ -95,11 +95,12 @@ Les documents d'entrée existent en anglais, en français et en allemand. L'angl
 
 Référence (en anglais uniquement) :
 
+- [Cahier des charges v1.4](docs/specification-v1.4.md) — exigences (édition publique, sans les coûts, les estimations de durée ni les questions ouvertes)
 - [Schéma de base de données](docs/database.md) — PostgreSQL + PostGIS : tables, contraintes et choix de conception
 - [Décisions d'architecture (ADR)](docs/adr/README.md) — pourquoi le système est construit ainsi
 - [Journal des modifications](CHANGELOG.md)
 
-Le cahier des charges, la référence API et les guides de développement restent dans le dépôt privé.
+La référence API et les guides de développement restent dans le dépôt privé.
 
 ## Pratiques d'ingénierie
 

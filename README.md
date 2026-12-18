@@ -93,11 +93,12 @@ Entry documents exist in English, French and German. English is the source: when
 
 Reference (English only):
 
+- [Specification v1.4](docs/specification-v1.4.md) — requirements (public edition, without costs, schedule estimates and open questions)
 - [Database schema](docs/database.md) — PostgreSQL + PostGIS: tables, constraints and design decisions
 - [Architecture decision records](docs/adr/README.md) — why the system is built this way
 - [Changelog](CHANGELOG.md)
 
-The specification, the API reference and the developer guides stay in the private repository.
+The API reference and the developer guides stay in the private repository.
 
 ## Engineering practices
 

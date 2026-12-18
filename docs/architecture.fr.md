@@ -5,7 +5,7 @@
 > [!NOTE]
 > Traduction de [architecture.md](architecture.md). En cas de différence, la version anglaise fait foi.
 
-Ce document explique comment Ongola Express est construit et pourquoi. C'est le point de départ avant de modifier quoi que ce soit qui traverse la frontière d'un composant. Les tables sont dans le [schéma de base de données](database.md) ; chaque décision importante a son [ADR](adr/README.md) (documents de référence en anglais).
+Ce document explique comment Ongola Express est construit et pourquoi. C'est le point de départ avant de modifier quoi que ce soit qui traverse la frontière d'un composant. Les exigences viennent du [cahier des charges v1.4](specification-v1.4.md) ; les tables sont dans le [schéma de base de données](database.md) ; chaque décision importante a son [ADR](adr/README.md) (documents de référence en anglais).
 
 ## 1. Contexte
 

@@ -95,11 +95,12 @@ Die Einstiegsdokumente gibt es auf Englisch, Französisch und Deutsch. Englisch 
 
 Referenz (nur Englisch):
 
+- [Lastenheft v1.4](docs/specification-v1.4.md) — Anforderungen (öffentliche Ausgabe, ohne Kosten, Zeitschätzungen und offene Fragen)
 - [Datenbankschema](docs/database.md) — PostgreSQL + PostGIS: Tabellen, Constraints und Entwurfsentscheidungen
 - [Architekturentscheidungen (ADRs)](docs/adr/README.md) — warum das System so gebaut ist
 - [Änderungsprotokoll](CHANGELOG.md)
 
-Das Lastenheft, die API-Referenz und die Entwicklerdokumentation bleiben im privaten Repository.
+Die API-Referenz und die Entwicklerdokumentation bleiben im privaten Repository.
 
 ## Technische Grundsätze
 

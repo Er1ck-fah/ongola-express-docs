@@ -5,7 +5,7 @@
 > [!NOTE]
 > Übersetzung von [architecture.md](architecture.md). Bei Abweichungen gilt die englische Fassung.
 
-Dieses Dokument erklärt, wie Ongola Express aufgebaut ist und warum. Es ist der Ausgangspunkt, bevor etwas geändert wird, das eine Komponentengrenze überschreitet. Die Tabellen stehen im [Datenbankschema](database.md); jede wesentliche Entscheidung hat ein [ADR](adr/README.md) (Referenzdokumente auf Englisch).
+Dieses Dokument erklärt, wie Ongola Express aufgebaut ist und warum. Es ist der Ausgangspunkt, bevor etwas geändert wird, das eine Komponentengrenze überschreitet. Die Anforderungen stammen aus dem [Lastenheft v1.4](specification-v1.4.md); die Tabellen stehen im [Datenbankschema](database.md); jede wesentliche Entscheidung hat ein [ADR](adr/README.md) (Referenzdokumente auf Englisch).
 
 ## 1. Kontext
 

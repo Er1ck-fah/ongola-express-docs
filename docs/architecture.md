@@ -2,7 +2,7 @@
 
 English · [Français](architecture.fr.md) · [Deutsch](architecture.de.md)
 
-This document explains how Ongola Express is put together and why. It is the place to start before changing anything that crosses a component boundary. Tables are in the [database schema](database.md); each significant decision has an [ADR](adr/README.md).
+This document explains how Ongola Express is put together and why. It is the place to start before changing anything that crosses a component boundary. Requirements come from the [specification v1.4](specification-v1.4.md); tables are in the [database schema](database.md); each significant decision has an [ADR](adr/README.md).
 
 ## 1. Context
 

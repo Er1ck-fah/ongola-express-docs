@@ -2,7 +2,7 @@
 
 PostgreSQL 16 + PostGIS 3.4. Versioned SQL migrations run with [golang-migrate](https://github.com/golang-migrate/migrate).
 
-References to "the spec" point to the project's specification (v1.4), which is not published here.
+References to "the spec" point to the [specification v1.4](specification-v1.4.md).
 
 ## Migrations
 
